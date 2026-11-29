@@ -1,6 +1,6 @@
 # Chastity's Resume Revolution
 
-Preface
+# Preface
 
 Although I am an author of many books and computer programs, I have always found writing a resume to be a difficult task. The purpose of this section is to explain why resume writing is not usually like writing a book.
 
@@ -14,11 +14,15 @@ It also makes little sense to reject candidates with less experience. How does s
 
 On top of these existing problems, I face a new challenge. Humans are not reading most resumes. Artificial Intelligence robots are reading them and then sometimes forwarding them to humans. With this being the case, perhaps the way I write a resume should change. If a human is not reading it, why does it matter if it is 2 pages or 200 pages? A machine can read it all in a matter of seconds and scan for those keywords that matter when the AI decides which application to show to the hiring manager. But getting my application, resume, or cover letter to a real human being is only step 1.
 
-Step 2 is getting a human to understand who I am and why they should hire me over the other applicants.
+Step 2 is getting a human to understand who I am and why they should hire me over the other applicants. This puts me in an awkward position because I am not competitive by nature, unless I am playing Chess. I also firmly believe that everyone should be given an equal opportunity.
 
-As an autistic transgender person who is aware of how humans discriminate by appearance and false stereotypes, I know that I won’t win the favor of average humans. Machines are a different story. I am fluent in the binary and hexadecimal number systems and have hacked video games, written tools in C and Assembly language, and spent time with operating systems most people don’t even know exist, such as DOS, Linux, ReactOS, FreeBSD, and Minix.
+However, the world does not follow my ideals. In my experience as an autistic and transgender person who is aware of how humans discriminate by appearance and false stereotypes, I know that I won’t win the favor of average humans. Unless the person interviewing and whoever makes the final decision are willing to look past my appearance and my work ethic and proven skills, they will probably pick someone else.
+
+Machines are a different story. I am fluent in the binary and hexadecimal number systems and have hacked video games, written tools in C and Assembly language, and spent time with operating systems most people don’t even know exist, such as DOS, Linux, ReactOS, FreeBSD, and Minix.
 
 Humans are not easy to change, but machines can be manipulated, algorithms can be reverse-engineered, and any lock designed to shut people out, including digital locks, can be broken with enough time and perseverance. Therefore, my Resume Revolution will test the limits of both human intelligence and Artificial Intelligence.
+
+Therefore, the motivation for writing this book, Chastity's Resume Revolution, is to get past step 1 and apply the scientific method when applying to jobs so that, as this document improves, I keep track of which versions reached a human who contacted me.
 
 # Introduction
 

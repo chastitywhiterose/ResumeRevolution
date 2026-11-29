@@ -28,11 +28,17 @@ Therefore, the motivation for writing this book, Chastity's Resume Revolution, i
 
 What you are about to read is my document containing my resume, work history, and plenty of additional details that a short resume cannot cover. I use this information to create resumes depending on the need. This document gives me a common source which allows me to keep the information up to date.
 
-One of the things I learned during my Full Sail University portfolio classes was the fact that resumes are required to be read by Artificial Intelligence before some of them are passed to an actual employer who may hire a person for the job.
+This document is more properly referred to as a CV (curriculum vitae), because it is much longer than the standard 1 or 2 pages, and because it is generic in nature rather than being targeted for a specific role. However, my ideal position is being a Technical Writer, but my writing spans all genres.
+
+I am a Creative Writing Graduate of Full Sail University, and one of the most valuable things I learned during my  portfolio classes was the fact that resumes are required to be read by Artificial Intelligence before some of them are passed to an actual employer who may hire a person for the job.
 
 However, I do not write for AI and I refuse to be judged by it. I deserve to have a real person read my information just as my ancestors did before there was AI. I refuse to be lazy and let AI write my resume for me and I will not work with those who never read what I have to offer because the machine never passed it onto a real person.
 
-I know that a resume is written for an employer to be able to read quickly because when they are reading hundreds of resumes, it is quite time-consuming to read them if they are too long. For the highest chances of obtaining a job, the applicant must have a resume of one or two pages.
+If I miss opportunities due to my standards, then it is the fault of company managers who decide to compromise quality and replace human decisions with machines that are less trustworthy and more expensive than hiring humans to do a good job.
+
+American convention expects a resume to be short enough for an employer to be able to read quickly because their time is valuable. My job is to make sure that the most relevant information is available so that those who reject me can do so quickly. However, I want those who see my potential and read my list of publications, skills to enjoy the experience of reading and maybe even learn something new about how things can be done in a new way. After all, the goal is to cause a Revolution.
+
+ and history of why I started and left previous jobs
 
 However, I also know that this system can lead to problems. First of all, if a resume is short, then certainly many details are left out. There is no way that a few bullet points on my list of work history could explain everything I did in my over ten years at Hy-Vee. The information is also useless to someone who has neither shopped nor worked at the Hy-Vee grocery store to understand the terminology specific to that company.
 
@@ -175,7 +181,7 @@ I am highly skilled at playing Chess as well as using the previously mentioned s
 
 # Detailed Education and Work History
 
-Unlike most people who attended public or private school for most of their childhood, I was actually homeschooled by my mother ever since we moved to Missouri, and the laws enabled her to homeschool me. I was severely bullied in public elementary school before that and was taught how to read by my mother at home because they did not teach phonics in public school. For my safety and better education, my mother schooled me until I was 18, and then I later got my GED in 2009 at MCC-Longview in Lee's Summit.
+Unlike most people who attended public or private school for most of their childhood, I was actually home-schooled by my mother ever since we moved to Missouri, and the laws enabled her to homeschool me. I was severely bullied in public elementary school before that and was taught how to read by my mother at home because they did not teach phonics in public school. For my safety and better education, my mother schooled me until I was 18, and then I later got my GED in 2009 at MCC-Longview in Lee's Summit.
 
 In 2023, I made the move to continue my education and go into the entirely new fields of writing and teaching Chess. It was a Chess Journalist by the name of Tarjei J. Svensen who gave me the idea to combine writing with my love of the game of Chess. I especially take notice of news related to LGBTQIA issues and Gender Inequality in the world of competitive Chess.
 

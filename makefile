@@ -1,6 +1,6 @@
 push:
 	git add .
-	git commit -m "Code Cookbook Update"
+	git commit -m "Chastity Resume Update"
 	git push
 book:
 	pandoc ChastityResumeRevolution.md -o Resume-Book.odt --reference-doc custom-reference.odt

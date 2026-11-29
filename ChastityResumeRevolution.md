@@ -1,5 +1,27 @@
 # Chastity's Resume Revolution
 
+Preface
+
+Although I am an author of many books and computer programs, I have always found writing a resume to be a difficult task. The purpose of this section is to explain why resume writing is not usually like writing a book.
+
+The common advice I receive is that it must be kept brief because hiring managers don’t have time to read long resumes when they have hundreds of applicants to read before they pick those they will interview.
+
+This is a sharp contrast to the method I use when writing a book. In a book, the more content and details there are, the better the reader can understand what my intention is and what I am trying to teach them.
+
+I am told that a resume must be short, but applicants with more education, work experience, and skills will have longer resumes than less experienced people. It makes little sense to punish people for being more qualified for the job because they have more training.
+
+It also makes little sense to reject candidates with less experience. How does someone get experience when no one hires them because they don’t have the required ten years of work experience and a bachelor’s degree for an “entry-level” job that pays minimum wage?
+
+On top of these existing problems, I face a new challenge. Humans are not reading most resumes. Artificial Intelligence robots are reading them and then sometimes forwarding them to humans. With this being the case, perhaps the way I write a resume should change. If a human is not reading it, why does it matter if it is 2 pages or 200 pages? A machine can read it all in a matter of seconds and scan for those keywords that matter when the AI decides which application to show to the hiring manager. But getting my application, resume, or cover letter to a real human being is only step 1.
+
+Step 2 is getting a human to understand who I am and why they should hire me over the other applicants.
+
+As an autistic transgender person who is aware of how humans discriminate by appearance and false stereotypes, I know that I won’t win the favor of average humans. Machines are a different story. I am fluent in the binary and hexadecimal number systems and have hacked video games, written tools in C and Assembly language, and spent time with operating systems most people don’t even know exist, such as DOS, Linux, ReactOS, FreeBSD, and Minix.
+
+Humans are not easy to change, but machines can be manipulated, algorithms can be reverse-engineered, and any lock designed to shut people out, including digital locks, can be broken with enough time and perseverance. Therefore, my Resume Revolution will test the limits of both human intelligence and Artificial Intelligence.
+
+# Introduction
+
 What you are about to read is my document containing my resume, work history, and plenty of additional details that a short resume cannot cover. I use this information to create resumes depending on the need. This document gives me a common source which allows me to keep the information up to date.
 
 One of the things I learned during my Full Sail University portfolio classes was the fact that resumes are required to be read by Artificial Intelligence before some of them are passed to an actual employer who may hire a person for the job.

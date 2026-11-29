@@ -36,15 +36,15 @@ However, I do not write for AI and I refuse to be judged by it. I deserve to hav
 
 If I miss opportunities due to my standards, then it is the fault of company managers who decide to compromise quality and replace human decisions with machines that are less trustworthy and more expensive than hiring humans to do a good job.
 
-American convention expects a resume to be short enough for an employer to be able to read quickly because their time is valuable. My job is to make sure that the most relevant information is available so that those who reject me can do so quickly. However, I want those who see my potential and read my list of publications, skills to enjoy the experience of reading and maybe even learn something new about how things can be done in a new way. After all, the goal is to cause a Revolution.
+American convention expects a resume to be short enough for an employer to be able to read quickly because their time is valuable. My job is to make sure that the most relevant information is available so that those who reject me can do so quickly. However, I want those who see my potential and read my list of publications and skills to enjoy the experience of reading and maybe even learn something new about how things can be done in a new way. After all, the goal is to cause a Revolution.
 
- and history of why I started and left previous jobs
+Last, but certainly not least, I have included the history of why I started and left previous jobs. An employer needs to know more than just company names, position titles, and start-end dates.
 
-However, I also know that this system can lead to problems. First of all, if a resume is short, then certainly many details are left out. There is no way that a few bullet points on my list of work history could explain everything I did in my over ten years at Hy-Vee. The information is also useless to someone who has neither shopped nor worked at the Hy-Vee grocery store to understand the terminology specific to that company.
+For example, there is no way that a few bullet points on my list of work history could explain everything I did in my over ten years at Hy-Vee. The information is also useless to someone who has neither shopped nor worked at the Hy-Vee grocery store to understand the terminology specific to that company. But if you had been there, you would have seen me help in almost every department at least once.
 
-Similarly, many companies would expect the applicant to have experience in Microsoft Word, but what they wouldn't know is that LibreOffice Writer could serve the same purposes as Microsoft Word and get the job done. Therefore, Free and Open-Source software experience will get overlooked by many employers who lack the education to know what they are reading on a resume.
+Similarly, many software or publishing companies would expect the applicant to have experience in Microsoft Word, but what they wouldn't know is that LibreOffice Writer can serve the same purposes as Microsoft Word and get the job done. Therefore, Free and Open-Source software experience will get overlooked by many employers who lack the education to know what they are reading on a resume.
 
-I am a Technical Writer. My best genre of writing is when I am writing about how to do something. I might be writing about how to play a game, use some kind of software tool, or the steps involved in publishing a book.
+Although my work spans I am a Technical Writer. My best genre of writing is when I am writing about how to do something. I might be writing about how to play a game, use some kind of software tool, or the steps involved in publishing a book.
 
 # Chastity's Resume
 

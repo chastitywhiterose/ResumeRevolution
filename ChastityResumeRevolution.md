@@ -76,7 +76,7 @@ I am a writer who specializes in teaching intelligent activities like Chess and 
 
 ### Full Sail University
 
-- Associate of Applied Science in Creative Writing (A.A.S.) - July 2025
+- Associate of Applied Science in Creative Writing (A.A.S.) - July 2025 GPA: 3.80
 
 ### Metropolitan Community College-Longview
 

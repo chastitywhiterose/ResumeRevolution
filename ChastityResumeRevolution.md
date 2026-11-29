@@ -44,11 +44,13 @@ For example, there is no way that a few bullet points on my list of work history
 
 Similarly, many software or publishing companies would expect the applicant to have experience in Microsoft Word, but what they wouldn't know is that LibreOffice Writer can serve the same purposes as Microsoft Word and get the job done. Therefore, Free and Open-Source software experience will get overlooked by many employers who lack the education to know what they are reading on a resume.
 
-Although my work spans I am a Technical Writer. My best genre of writing is when I am writing about how to do something. I might be writing about how to play a game, use some kind of software tool, or the steps involved in publishing a book.
+Although my work spans many fields, I call myself a Technical Writer. My best genre of writing is when I am writing about how to do something. I might be writing about how to play a game, use some kind of software tool, or the steps involved in publishing a book.
+
+The following
 
 # Chastity's Resume
 
-## Artist, Author, Chess Coach, and Technical Writer
+## Technical Writer, Raster/Vector Artist, Book Author, and Open Source Computer Programmer
 
 - Pen Name - Chastity White Rose
 - Legal Name - Chandler Isaac Klebs

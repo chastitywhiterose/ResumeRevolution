@@ -46,7 +46,7 @@ Similarly, many software or publishing companies would expect the applicant to h
 
 Although my work spans many fields, I call myself a Technical Writer. My best genre of writing is when I am writing about how to do something. I might be writing about how to play a game, use some kind of software tool, or the steps involved in publishing a book.
 
-The following
+The next section is the resume. It can be as short or long for you as you wish. It all depends on how much you want to read.
 
 # Chastity's Resume
 
@@ -80,26 +80,26 @@ I am a writer who specializes in teaching intelligent activities like Chess and 
 
 - General Education Diploma
 
-# Experience
+## Experience
 
-## Wal-Mart
+### Wal-Mart
 
 Location: 1000 NE Sam Walton Ln Lee's Summit, MO 64086
 
-### Overnight Maintenance Associate - October 2025 - Present
+#### Overnight Maintenance Associate - October 2025 - Present
 
 - Sweeps, mops, and scrubs floors with proper equipment
 - Loads and unloads trucks
 - Makes cardboard bales
 - Cleans bathrooms and empties trash of whole store
 
-### Overnight Stock Team Associate - September 2023 - October 2025
+#### Overnight Stock Team Associate - September 2023 - October 2025
 
 - Stocked Food and General Merchandise until 5 AM. Moved to other departments as instructed.
 - Removed all trash and pallets from floor before customers arrive at store opening and then assist customers in locating and purchasing merchandise. Organized shelves until 7 AM.
 - Start work in assigned area at 10 PM. Report work progress to Coaches and Team Leads through the night.
 
-## GameStop
+### GameStop
 
 Location: 1041 NE Sam Walton Ln
 
@@ -109,21 +109,22 @@ Location: 1041 NE Sam Walton Ln
 - Answered technical questions based on experience and reading materials employees were given.
 - Promoted Gamestop Pro-Membership and explained how it saves money to recurring customers of over $60 annually.
 
-## Hy-Vee
+### Hy-Vee
 
 Location: 301 NE Rice Road Lee's Summit, MO 64086
 
-### Floral Clerk and other Departments - October 2012 - July 2023
+#### Floral Clerk and other Departments - October 2012 - July 2023
 
 - Stocked Health Market and Health and Beauty Department.
 - Wrote down Floral Delivery orders both in person and over the phone. Prepared these orders for pickup or delivery. Acted as Cashier at Floral Register. Regularly served over 100 customers on each Valentine's Day and Mother's Day.
 - Sold items to customers, watered plants, and cleaned the shop before closing at 7 PM.
 
-## Brillient
+### Brillient
 
 Location: 150 NW Space Center Loop Lee's Summit, MO 64064
 
-- General Clerk - June 2019 - April 2021
+#### General Clerk - June 2019 - April 2021
+
 - Kept records and tracked files at the National Records Center containing 17 million files.
 -  Sorted incoming files to the facility and entered barcode numbers into the computer database managed by the Department of Homeland Security. Maintained Data Entry quota of 400 files per hour.
 - Placed files on the shelves and kept locations recorded digitally and on paper. Maintained Quota of 160 
@@ -138,7 +139,7 @@ files per hour.
 - [Chandler's Honesty](https://www.amazon.com/dp/B08YDT2XQG) - authored a series of mental health conversations with a unicorn since 2017.
 - [The Elevator Debate](https://adelaidebooks.org/the-elevator-debate) - composed a flash fiction story about a political disagreement between co-workers.
 
-## Video Game Publications
+## Software Publications
 
 - [Chaste Tris](https://store.steampowered.com/app/1986120/Chaste_Tris/) - Published a relaxing clone of Tetris with no gravity to be used as a teaching tool. Released May 31, 2022.
 - [Chaste Chess](https://chastitywhiterose.itch.io/cpu-chaste-chess) - Published a small tool for creating animations of Chess games. Released on itch.io May 18, 2025.

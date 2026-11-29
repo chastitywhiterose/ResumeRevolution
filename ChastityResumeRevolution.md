@@ -133,15 +133,20 @@ files per hour.
 ## Book Publications
 
 - [Chastity's Chess Chapters](https://www.amazon.com/dp/B0F44DG4XD) - authored a 100 page paperback and e-book to train Chess players.
-- [Assembly Arithmetic Algorithms-DOS](https://leanpub.com/assemblyarithmeticalgorithms-dos) - authored a book on Assembly language for the DOS operating system.
-- [Chastity's Code Cookbook](https://www.amazon.com/dp/B0GQT9FF33/) - Introduction and Reference for Computer Programming
+- [Assembly Arithmetic Algorithms-DOS](https://leanpub.com/assemblyarithmeticalgorithms-dos) - I authored a Leanpub book on Assembly language for the DOS operating system. This book also obtained a contract with [Project Q Publishing](https://www.projectqpub.com/about) for the [paperback edition](https://www.projectqpub.com/books/assembly-arithmetic-algorithms)
+
+- [Assembly Arithmetic Algorithms-Linux](https://leanpub.com/assemblyarithmeticalgorithms-Linux) - The second book on Assembly language was written for the Linux operating system and covers system calls for 32 and 64 bit Linux running on Intel or AMD machines.
+
+- [Chastity's Code Cookbook](https://www.amazon.com/dp/B0GQT9FF33/) - Introduction and Reference for Computer Programming containing C and other programming languages.
 - [Minimal Markdown for Authors](https://www.amazon.com/Minimal-Markdown-Authors-Publish-Software/dp/B0FJ7HHLK8) - How to Write and Publish a Book Using Open Source Software
-- [Chandler's Honesty](https://www.amazon.com/dp/B08YDT2XQG) - authored a series of mental health conversations with a unicorn since 2017.
+- [Chandler's Honesty](https://www.amazon.com/dp/B08YDT2XQG) - I authored a series of mental health conversations with a unicorn since 2017. This was to document my spiritual transformation of how I accepted my transgender identity and found peace with God.
 - [The Elevator Debate](https://adelaidebooks.org/the-elevator-debate) - composed a flash fiction story about a political disagreement between co-workers.
 
 ## Software Publications
 
 - [Chaste Hex](https://github.com/chastitywhiterose/chastehex) - A command line hex editor for Linux, DOS, and Windows written in C and Assembly language
+
+- [Chaste Cmp](https://github.com/chastitywhiterose/chastecmp) - A hexadecimal file comparison tool to list differences between two binary files. It is the companion tool of Chaste Hex.
 
 - [Chaste Tris](https://store.steampowered.com/app/1986120/Chaste_Tris/) - A relaxing clone of Tetris with no gravity to be used for zero stress teaching or practice. Released on Steam May 31, 2022.
 
@@ -249,4 +254,8 @@ I often wonder if there are any roles involving writing or technology that I cou
 
 But one thing that I know for a fact from my ten-plus years as an author and my Full Sail University classes is that being a writer is the least reliable source of income unless a person is both highly skilled and fortunate enough to be employed by the right company, they cannot make a living on writing alone. Therefore, I intend to stay with Walmart while I write in my free time. The main purpose of my writing is to make a difference in the world and inspire people to think differently.
 
-#
+# Work Preferences and Restrictions
+
+My primary restriction in finding work is location. I do not drive a car, most notably because I can't afford to. Therefore, my options are local work in Lee's Summit Missouri that I can walk to or remote jobs which don't require travel.
+
+I am willing to try any remote position I am qualified for, but specifically will prioritize something involving computers, charity work, LGBTQIA+ advocacy, and Animal Rights/Welfare. If I believe in the mission, I would volunteer or become an intern to prove myself.

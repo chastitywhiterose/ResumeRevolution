@@ -1,5 +1,7 @@
 # Chastity's Resume Revolution
 
+Curriculum Vitae of the Autistic Assembly Author
+
 # Preface
 
 Although I am an author of many books and computer programs, I have always found writing a resume to be a difficult task. The purpose of this section is to explain why resume writing is not usually like writing a book.

@@ -26,13 +26,13 @@ Therefore, the motivation for writing this book, Chastity's Resume Revolution, i
 
 # Introduction
 
-What you are about to read is my document containing my resume, work history, and plenty of additional details that a short resume cannot cover. I use this information to create resumes depending on the need. This document gives me a common source which allows me to keep the information up to date.
+What you are about to read is my document containing my resume, work history, and plenty of additional details that a short resume cannot cover. I use this information to create resumes depending on the need. This document gives me a common source that allows me to keep the information up to date.
 
 This document is more properly referred to as a CV (curriculum vitae), because it is much longer than the standard 1 or 2 pages, and because it is generic in nature rather than being targeted for a specific role. However, my ideal position is being a Technical Writer, but my writing spans all genres.
 
-I am a Creative Writing Graduate of Full Sail University, and one of the most valuable things I learned during my  portfolio classes was the fact that resumes are required to be read by Artificial Intelligence before some of them are passed to an actual employer who may hire a person for the job.
+I am a Creative Writing Graduate of Full Sail University, and one of the most valuable things I learned during my portfolio classes was the fact that resumes are required to be read by Artificial Intelligence before some of them are passed to an actual employer who may hire a person for the job.
 
-However, I do not write for AI and I refuse to be judged by it. I deserve to have a real person read my information just as my ancestors did before there was AI. I refuse to be lazy and let AI write my resume for me and I will not work with those who never read what I have to offer because the machine never passed it onto a real person.
+However, I do not write for AI, and I refuse to be judged by it. I deserve to have a real person read my information just as my ancestors did before there was AI. I refuse to be lazy and let AI write my resume for me, and I will not work with those who never read what I have to offer because the machine never passed it on to a real person.
 
 If I miss opportunities due to my standards, then it is the fault of company managers who decide to compromise quality and replace human decisions with machines that are less trustworthy and more expensive than hiring humans to do a good job.
 
@@ -46,7 +46,7 @@ Similarly, many software or publishing companies would expect the applicant to h
 
 Although my work spans many fields, I call myself a Technical Writer. My best genre of writing is when I am writing about how to do something. I might be writing about how to play a game, use some kind of software tool, or the steps involved in publishing a book.
 
-The next section is the resume. It can be as short or long for you as you wish. It all depends on how much you want to read.
+The next section is the resume. It can be as short or as long as you wish. It all depends on how much you want to read. For your convenience, my suggestion is to look first at my retail experience if you want me to stock or sell things in a physical store. Still, for contract or freelance writing jobs, you should skip past the work history because my jobs at Hy-Vee, Brillient, GameStop, and Walmart are **completely irrelevant** to my skill at writing and the software I use to publish my books or articles.
 
 # Chastity's Resume
 

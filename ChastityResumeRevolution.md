@@ -163,7 +163,7 @@ I have provided a summary of the top skills or software tools I have experience 
 
 ## Markdown
 
-Markdown is a Markup language that is an alternative to HTML. I have used it to save me time when writing books and essays for school assignments. The strength of Markdown is that it does not depend on specific software or operating systems because it is a pure text language.
+Markdown is a Markup language that is an alternative to HTML. I have used it to save me time when writing books and essays for school assignments. The strength of Markdown is that it does not depend on specific software or operating systems because it is a pure text language. My short book: [Minimal Markdown for Authors](https://www.amazon.com/Minimal-Markdown-Authors-Publish-Software/dp/B0FJ7HHLK8) is designed to teach other people how to write in markdown and the software that I have found most helpful for publishing on Amazon, Draft2Digital, Google Play, and Leanpub.
 
 ## LibreOffice
 
@@ -189,7 +189,9 @@ I am highly skilled at playing Chess as well as using the previously mentioned s
 
 Unlike most people who attended public or private school for most of their childhood, I was actually home-schooled by my mother ever since we moved to Missouri, and the laws enabled her to homeschool me. I was severely bullied in public elementary school before that and was taught how to read by my mother at home because they did not teach phonics in public school. For my safety and better education, my mother schooled me until I was 18, and then I later got my GED in 2009 at MCC-Longview in Lee's Summit.
 
-In 2023, I made the move to continue my education and go into the entirely new fields of writing and teaching Chess. It was a Chess Journalist by the name of Tarjei J. Svensen who gave me the idea to combine writing with my love of the game of Chess. I especially take notice of news related to LGBTQIA issues and Gender Inequality in the world of competitive Chess.
+In 2023, I enrolled in Full Sail University with the motivation to continue my education and go into the entirely new fields of writing and teaching Chess.
+
+It was a Chess Journalist by the name of Tarjei J. Svensen who gave me the idea to combine writing with my love of the game of Chess. I especially take notice of news related to LGBTQIA issues and Gender Inequality in the world of competitive Chess. My Chess book: Chastity's Chess Chapters was the first result of this inspiration and education.
 
 But as good as I am at playing and teaching Chess, I seem to be even better at using free and Open-Source software to create high-quality PDF and EPUB files, which can be printed or viewed on any digital screen.
 
@@ -201,7 +203,7 @@ These skills can be used for writing tutorials or documentation of how a product
 
 Being a Technical Writer is general-purpose enough that it can apply to anything. I will prove this point by explaining each of my previous jobs and their possible relevance to my future as a writer. Although my main experience is in grocery stores, I believe my communication skills, both in speaking and writing, have been shaped by experiences with real customers, associates, and managers.
 
-# Hy-Vee
+## Hy-Vee
 
 My first job was with Hy-Vee. I was a Courtesy Clerk, which is a fancy term for someone who sacks groceries, helps customers load their cars, and brings in the carts.
 
@@ -217,7 +219,7 @@ I frequently closed the shop and was the only employee there in the evenings. I 
 
 I was very good at this position but was forced to leave because Hy-Vee refused to allow me to move up to a full-time position. They said I had no skills or qualifications for anything. My customers and former co-workers would disagree. I could not make a living on 16 hours a week, so I resigned permanently in July of 2023.
 
-# Brillient
+## Brillient
 
 Brillient is a government contract company that manages various things for federal agencies.
 
@@ -227,13 +229,13 @@ Due to the sensitive nature of the documents, a government clearance is required
 
 I also worked at Hy-Vee on and off during some of the time I was at this job. After it ended, I went back to working regularly at Hy-Vee in Independence until transferring back to my original Lees Summit # Hy-Vee, where I first started.
 
-# Gamestop
+## Gamestop
 
 Besides working at Hy-Vee, I also started working part-time at GameStop in 2022. I cleaned the shop and helped customers find the video games they were looking for. I enjoyed this job a lot, and it felt more like play than work. I never worked enough hours to make a significant amount of money, but I enjoyed it until I became too busy with Walmart later on.
 
 My interest in video games was primarily why I even applied for GameStop in the first place. The best knowledge I have is about the video games of the 1980s and 1990s. I also started the development of my Tetris game, Chaste Tris, during this time because I was inspired by my former roommate, who still had the original 1985 Gameboy and the Tetris game published for Gameboy in 1989. I understood that some games are so good that they must be protected and passed on. I no longer work for Gamestop, but my life is still just as dedicated to classic video games like Tetris, Solitaire, Pacman, and, of course, board games like Chess, Shogi, and Xiangqi. I love the players, and I love the games.
 
-# Walmart
+## Walmart
 
 My job with Walmart started in September of 2023. Of the many places I applied to after leaving Hy-Vee, Walmart gave me the job of Overnight Stocker because it was the biggest need at the time. My experience with Hy-Vee served me well, but I found this job much easier than my time as a Hy-Vee Floral clerk because I was part of a team rather than being left alone with all the responsibilities I had in the Floral Department.
 
@@ -246,3 +248,5 @@ My job at Walmart doesn't involve any writing other than texting my team leads a
 I often wonder if there are any roles involving writing or technology that I could obtain at Walmart. My current job as an Overnight Stocker is nice, but it does not use my computer skills or the detailed writing that is enhanced by my autistic brain.
 
 But one thing that I know for a fact from my ten-plus years as an author and my Full Sail University classes is that being a writer is the least reliable source of income unless a person is both highly skilled and fortunate enough to be employed by the right company, they cannot make a living on writing alone. Therefore, I intend to stay with Walmart while I write in my free time. The main purpose of my writing is to make a difference in the world and inspire people to think differently.
+
+#

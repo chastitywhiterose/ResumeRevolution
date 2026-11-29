@@ -141,8 +141,11 @@ files per hour.
 
 ## Software Publications
 
-- [Chaste Tris](https://store.steampowered.com/app/1986120/Chaste_Tris/) - Published a relaxing clone of Tetris with no gravity to be used as a teaching tool. Released May 31, 2022.
-- [Chaste Chess](https://chastitywhiterose.itch.io/cpu-chaste-chess) - Published a small tool for creating animations of Chess games. Released on itch.io May 18, 2025.
+- [Chaste Hex](https://github.com/chastitywhiterose/chastehex) - A command line hex editor for Linux, DOS, and Windows written in C and Assembly language
+
+- [Chaste Tris](https://store.steampowered.com/app/1986120/Chaste_Tris/) - A relaxing clone of Tetris with no gravity to be used for zero stress teaching or practice. Released on Steam May 31, 2022.
+
+- [Chaste Chess](https://chastitywhiterose.itch.io/cpu-chaste-chess) - A small tool for creating animations of Chess games. Released on itch.io May 18, 2025.
 
 ## Skills
 

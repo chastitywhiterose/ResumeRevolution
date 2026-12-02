@@ -134,6 +134,8 @@ files per hour.
 
 ## Book Publications
 
+- [The Story of Chad](https://leanpub.com/thestoryofchad) My first fiction novel about a man in a small town called Podunk who tries to be a good Christian and live as Jesus would.
+
 - [Chastity's Chess Chapters](https://www.amazon.com/dp/B0F44DG4XD) - authored a 100 page paperback and e-book to train Chess players.
 - [Assembly Arithmetic Algorithms-DOS](https://leanpub.com/assemblyarithmeticalgorithms-dos) - I authored a Leanpub book on Assembly language for the DOS operating system. This book also obtained a contract with [Project Q Publishing](https://www.projectqpub.com/about) for the [paperback edition](https://www.projectqpub.com/books/assembly-arithmetic-algorithms)
 

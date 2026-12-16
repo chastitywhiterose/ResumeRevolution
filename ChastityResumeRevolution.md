@@ -20,9 +20,11 @@ Step 2 is getting a human to understand who I am and why they should hire me ove
 
 However, the world does not follow my ideals. In my experience as an autistic and transgender person who is aware of how humans discriminate by appearance and false stereotypes, I know that I won’t win the favor of average humans. Unless the humans making the decision about who to hire are willing to look past my appearance, I don't stand much of a chance.
 
-If people instead look at my work ethic and proven skills, they will find that I have published books, written software, and obtained an Associates degree in Creative Writing with Full Sail University
+If people instead look at my work history and proven skills, they will find that I have published books, written software, and obtained an Associate's degree in Creative Writing with Full Sail University while still working regular retail jobs.
 
-Machines are a different story. I am fluent in the binary and hexadecimal number systems and have hacked video games, written tools in C and Assembly language, and spent time with operating systems most people don’t even know exist, such as DOS, Linux, ReactOS, FreeBSD, and Minix.
+One of the most frustrating things about working in a grocery store is that the average 16 year old who is rude to customers and won't stop playing on their phone is paid the same as me, an adult who is old enough to be their parent. The managers at the top of the company are not even present in the store and they don't even know who I am.
+
+Although I find communicating with humans difficult, machines are a different story. I am fluent in the binary and hexadecimal number systems and have hacked video games, written tools in C and Assembly language, and spent time with operating systems most people don’t even know exist, such as DOS, Linux, ReactOS, FreeBSD, and Minix.
 
 Humans are not easy to change, but machines can be manipulated, algorithms can be reverse-engineered, and any lock designed to shut people out, including digital locks, can be broken with enough time and perseverance. Therefore, my Resume Revolution will test the limits of both human intelligence and Artificial Intelligence.
 

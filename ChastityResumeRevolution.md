@@ -32,10 +32,9 @@ Humans are not easy to change, but machines can be manipulated, algorithms can b
 
 Honest feedback from a human, whether positive or negative is something I plan to treat the same as the messages from an assembler or compiler. The results are binary because only two possibilities exist. The code is either correct or it isn't. A program either runs correctly or it does not. 
 
-Therefore, the motivation for writing this book, Chastity's Resume Revolution, is to apply the scientific method when applying to jobs so that, as this document improves, I keep track of which content passed the Artificial Intelligence and reached a human who will tell me whether or not I am hired, and also why the decision was made.
+Therefore, the motivation for writing this book, Chastity's Resume Revolution, is to apply the scientific method when applying to jobs so that, as this document improves, I keep track of which content passed the Artificial Intelligence and reached a human who will tell me whether or not I am hired, and also why the decision was made. Whoever is not honest with me is not worthy of me.
 
-I have done my best to write all the details of my paid work history and 
-Whoever is not honest with me is not worthy of me.
+I have done my best to write all the details of my paid work history and my most relevant achievements outside of work that set me apart from other people.
 
 # Introduction
 
@@ -57,7 +56,7 @@ For example, there is no way that a few bullet points on my list of work history
 
 Similarly, many software or publishing companies would expect the applicant to have experience in Microsoft Word, but what they wouldn't know is that LibreOffice Writer can serve the same purposes as Microsoft Word and get the job done. Therefore, Free and Open-Source software experience will get overlooked by many employers who lack the education to know what they are reading on a resume.
 
-Although my work spans many fields, I call myself a Technical Writer. My best genre of writing is when I am writing about how to do something. I might be writing about how to play a game, use some kind of software tool, or the steps involved in publishing a book.
+Although my work spans many fields, I frequently call myself a Technical Writer. My best genre of writing is when I am writing about how to do something. I might be writing about how to play a game, use some kind of software tool, or the steps involved in publishing a book. My book series: "Assembly Arithmetic Algorithms" is my most successful and highest quality written work because I did it as a labor of love to promote computer science literacy and the Free Software movement. 
 
 The next section is the resume. It can be as short or as long as you wish. It all depends on how much you want to read. For your convenience, my suggestion is to look first at my retail experience if you want me to stock or sell things in a physical store. Still, for contract or freelance writing jobs, you should skip past the work history because my jobs at Hy-Vee, Brillient, GameStop, and Walmart are **completely irrelevant** to my skill at writing and the software I use to publish my books or articles.
 

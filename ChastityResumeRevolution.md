@@ -32,8 +32,10 @@ Humans are not easy to change, but machines can be manipulated, algorithms can b
 
 Honest feedback from a human, whether positive or negative is something I plan to treat the same as the messages from an assembler or compiler. The results are binary because only two possibilities exist. The code is either correct or it isn't. A program either runs correctly or it does not. 
 
-Therefore, the motivation for writing this book, Chastity's Resume Revolution, is to get past step 1 and apply the scientific method when applying to jobs so that, as this document improves, I keep track of which versions reached a human who contacted me.
+Therefore, the motivation for writing this book, Chastity's Resume Revolution, is to apply the scientific method when applying to jobs so that, as this document improves, I keep track of which content passed the Artificial Intelligence and reached a human who will tell me whether or not I am hired, and also why the decision was made.
 
+I have done my best to write all the details of my paid work history and 
+Whoever is not honest with me is not worthy of me.
 
 # Introduction
 

@@ -24,11 +24,16 @@ If people instead look at my work history and proven skills, they will find that
 
 One of the most frustrating things about working in a grocery store is that the average 16 year old who is rude to customers and won't stop playing on their phone is paid the same as me, an adult who is old enough to be their parent. The managers at the top of the company are not even present in the store and they don't even know who I am.
 
-Although I find communicating with humans difficult, machines are a different story. I am fluent in the binary and hexadecimal number systems and have hacked video games, written tools in C and Assembly language, and spent time with operating systems most people don’t even know exist, such as DOS, Linux, ReactOS, FreeBSD, and Minix.
+For the most part, people never get to know me because knowing the age, sex, skin color, or religious beliefs of a person is not the same thing as talking to them and seeing how they treat customers or how reliably they show up to work. Humans are difficult to communicate with because they don't listen, nor do most of them read.
+
+Although I find communicating with humans difficult, because of their bias and prejudice, machines are a different story. I am fluent in the binary and hexadecimal number systems and have hacked video games, written tools in C and Assembly language, and spent time with operating systems most people don’t even know exist, such as DOS, Linux, ReactOS, FreeBSD, and Minix.
 
 Humans are not easy to change, but machines can be manipulated, algorithms can be reverse-engineered, and any lock designed to shut people out, including digital locks, can be broken with enough time and perseverance. Therefore, my Resume Revolution will test the limits of both human intelligence and Artificial Intelligence.
 
+Honest feedback from a human, whether positive or negative is something I plan to treat the same as the messages from an assembler or compiler. The results are binary because only two possibilities exist. The code is either correct or it isn't. A program either runs correctly or it does not. 
+
 Therefore, the motivation for writing this book, Chastity's Resume Revolution, is to get past step 1 and apply the scientific method when applying to jobs so that, as this document improves, I keep track of which versions reached a human who contacted me.
+
 
 # Introduction
 

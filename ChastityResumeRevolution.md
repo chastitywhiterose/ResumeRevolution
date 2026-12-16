@@ -18,7 +18,9 @@ On top of these existing problems, I face a new challenge. Humans are not readin
 
 Step 2 is getting a human to understand who I am and why they should hire me over the other applicants. This puts me in an awkward position because I am not competitive by nature, unless I am playing Chess. I also firmly believe that everyone should be given an equal opportunity.
 
-However, the world does not follow my ideals. In my experience as an autistic and transgender person who is aware of how humans discriminate by appearance and false stereotypes, I know that I won’t win the favor of average humans. Unless the person interviewing and whoever makes the final decision are willing to look past my appearance and my work ethic and proven skills, they will probably pick someone else.
+However, the world does not follow my ideals. In my experience as an autistic and transgender person who is aware of how humans discriminate by appearance and false stereotypes, I know that I won’t win the favor of average humans. Unless the humans making the decision about who to hire are willing to look past my appearance, I don't stand much of a chance.
+
+If people instead look at my work ethic and proven skills, they will find that I have published books, written software, and obtained an Associates degree in Creative Writing with Full Sail University
 
 Machines are a different story. I am fluent in the binary and hexadecimal number systems and have hacked video games, written tools in C and Assembly language, and spent time with operating systems most people don’t even know exist, such as DOS, Linux, ReactOS, FreeBSD, and Minix.
 

@@ -6,25 +6,35 @@ Curriculum Vitae of the Autistic Assembly Author
 
 Although I am an author of many books and computer programs, I have always found writing a resume to be a difficult task. The purpose of this section is to explain why resume writing is not usually like writing a book.
 
-The common advice I receive is that it must be kept brief because hiring managers don’t have time to read long resumes when they have hundreds of applicants to read before they pick those they will interview.
+The common advice I receive is that it must be kept brief because hiring managers don't have time to read long resumes when they have hundreds of applicants to read before they pick those they will interview.
 
 This is a sharp contrast to the method I use when writing a book. In a book, the more content and details there are, the better the reader can understand what my intention is and what I am trying to teach them.
 
 I am told that a resume must be short, but applicants with more education, work experience, and skills will have longer resumes than less experienced people. It makes little sense to punish people for being more qualified for the job because they have more training.
-
-It also makes little sense to reject candidates with less experience. How does someone get experience when no one hires them because they don’t have the required ten years of work experience and a bachelor’s degree for an “entry-level” job that pays minimum wage?
+env
+It also makes little sense to reject candidates with less experience. How does someone get experience when no one hires them because they don't have the required ten years of work experience and a bachelor's degree for an ***entry-level*** job that pays minimum wage?
 
 On top of these existing problems, I face a new challenge. Humans are not reading most resumes. Artificial Intelligence robots are reading them and then sometimes forwarding them to humans. With this being the case, perhaps the way I write a resume should change. If a human is not reading it, why does it matter if it is 2 pages or 200 pages? A machine can read it all in a matter of seconds and scan for those keywords that matter when the AI decides which application to show to the hiring manager. But getting my application, resume, or cover letter to a real human being is only step 1.
 
 Step 2 is getting a human to understand who I am and why they should hire me over the other applicants. This puts me in an awkward position because I am not competitive by nature, unless I am playing Chess. I also firmly believe that everyone should be given an equal opportunity.
 
-However, the world does not follow my ideals. In my experience as an autistic and transgender person who is aware of how humans discriminate by appearance and false stereotypes, I know that I won’t win the favor of average humans. Unless the person interviewing and whoever makes the final decision are willing to look past my appearance and my work ethic and proven skills, they will probably pick someone else.
+However, the world does not follow my ideals. In my experience as an autistic and transgender person who is aware of how humans discriminate by appearance and false stereotypes, I know that I won't win the favor of average humans. Unless the humans deciding who to hire are willing to look past my appearance, I don't stand much of a chance.
 
-Machines are a different story. I am fluent in the binary and hexadecimal number systems and have hacked video games, written tools in C and Assembly language, and spent time with operating systems most people don’t even know exist, such as DOS, Linux, ReactOS, FreeBSD, and Minix.
+If people instead look at my work history and proven skills, they will find that I have published books, written software, and obtained an Associate's degree in Creative Writing with Full Sail University while still working regular retail jobs.
+
+One of the most frustrating things about working in a grocery store is that the average 16-year-old who is rude to customers and won't stop playing on their phone is paid the same as me, an adult who is old enough to be their parent. The managers at the top of the company are not even present in the store, and they don't even know who I am.
+
+For the most part, people never get to know me because knowing the age, sex, skin color, or religious beliefs of a person is not the same thing as talking to them and seeing how they treat customers or how reliably they show up to work. Humans are difficult to communicate with because they don't listen, nor do most of them read.
+
+Although I find communicating with humans difficult because of their bias and prejudice, machines are a different story. I am fluent in the binary and hexadecimal number systems and have hacked video games, written tools in C and Assembly language, and spent time with operating systems most people don't even know exist, such as DOS, Linux, ReactOS, FreeBSD, and Minix.
 
 Humans are not easy to change, but machines can be manipulated, algorithms can be reverse-engineered, and any lock designed to shut people out, including digital locks, can be broken with enough time and perseverance. Therefore, my Resume Revolution will test the limits of both human intelligence and Artificial Intelligence.
 
-Therefore, the motivation for writing this book, Chastity's Resume Revolution, is to get past step 1 and apply the scientific method when applying to jobs so that, as this document improves, I keep track of which versions reached a human who contacted me.
+Honest feedback from a human, whether positive or negative, is something I plan to treat the same as the messages from an assembler or compiler. The results are binary because only two possibilities exist. The code is either correct or it isn't. A program either runs correctly or it does not.
+
+Therefore, the motivation for writing this book, Chastity's Resume Revolution, is to apply the scientific method when applying to jobs so that, as this document improves, I keep track of which content passed the Artificial Intelligence and reached a human who will tell me whether or not I am hired, and also why the decision was made. Whoever is not honest with me is not worthy of me.
+
+I have done my best to write all the details of my paid work history and my most relevant achievements outside of work that set me apart from other people.
 
 # Introduction
 
@@ -46,7 +56,7 @@ For example, there is no way that a few bullet points on my list of work history
 
 Similarly, many software or publishing companies would expect the applicant to have experience in Microsoft Word, but what they wouldn't know is that LibreOffice Writer can serve the same purposes as Microsoft Word and get the job done. Therefore, Free and Open-Source software experience will get overlooked by many employers who lack the education to know what they are reading on a resume.
 
-Although my work spans many fields, I call myself a Technical Writer. My best genre of writing is when I am writing about how to do something. I might be writing about how to play a game, use some kind of software tool, or the steps involved in publishing a book.
+Although my work spans many fields, I frequently call myself a Technical Writer. My best genre of writing is when I am writing about how to do something. I might be writing about how to play a game, use some kind of software tool, or the steps involved in publishing a book. My book series, "Assembly Arithmetic Algorithms", is my most successful and highest-quality written work because I did it as a labor of love to promote computer science literacy and the Free Software movement.
 
 The next section is the resume. It can be as short or as long as you wish. It all depends on how much you want to read. For your convenience, my suggestion is to look first at my retail experience if you want me to stock or sell things in a physical store. Still, for contract or freelance writing jobs, you should skip past the work history because my jobs at Hy-Vee, Brillient, GameStop, and Walmart are **completely irrelevant** to my skill at writing and the software I use to publish my books or articles.
 
@@ -133,6 +143,8 @@ Location: 150 NW Space Center Loop Lee's Summit, MO 64064
 files per hour.
 
 ## Book Publications
+
+- [The Story of Chad](https://leanpub.com/thestoryofchad) My first fiction novel about a man in a small town called Podunk who tries to be a good Christian and live as Jesus would.
 
 - [Chastity's Chess Chapters](https://www.amazon.com/dp/B0F44DG4XD) - authored a 100 page paperback and e-book to train Chess players.
 - [Assembly Arithmetic Algorithms-DOS](https://leanpub.com/assemblyarithmeticalgorithms-dos) - I authored a Leanpub book on Assembly language for the DOS operating system. This book also obtained a contract with [Project Q Publishing](https://www.projectqpub.com/about) for the [paperback edition](https://www.projectqpub.com/books/assembly-arithmetic-algorithms)
